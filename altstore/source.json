@@ -19,6 +19,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "0.9.5",
+          "buildVersion": "12",
+          "date": "2026-12-11",
+          "localizedDescription": "下线一次性旧库迁移桥接层，全面采用共享核心生成的平台默认配置、统一标签与连接分类规则，以及类型化 UniFFI 查询与事件接口，精简跨端 JSON 反序列化胶水代码。",
+          "downloadURL": "https://github.com/atsrxL/scatter-altstore/releases/download/v0.9.5/Scatter.ipa",
+          "size": 5047999,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.9.4",
           "buildVersion": "11",
           "date": "2026-12-11",
