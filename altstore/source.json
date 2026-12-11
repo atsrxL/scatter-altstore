@@ -19,6 +19,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "0.9.4",
+          "buildVersion": "11",
+          "date": "2026-12-11",
+          "localizedDescription": "同步共享核心条目移除与缩略图缓存清理修复；自动读取剪贴板前先核对系统剪贴板变更计数，减少无效后台请求；保留右滑单次点击永久删除、左滑使用其他 App 打开与本机移除能力。",
+          "downloadURL": "https://github.com/atsrxL/scatter-altstore/releases/download/v0.9.4/Scatter.ipa",
+          "size": 5010512,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.9.3",
           "buildVersion": "10",
           "date": "2026-11-20",
