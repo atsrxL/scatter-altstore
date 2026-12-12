@@ -19,6 +19,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "0.9.8",
+          "buildVersion": "14",
+          "date": "2026-12-12",
+          "localizedDescription": "设置页全面重排为全中文折叠式菜单（账号与连接、剪贴板、同步与网络、存储与清理、通知与系统、关于），每组头部提供实时状态摘要与「同系统同步」标记；Hub 自动下载上限新增预设档位与自定义字节数入口；系统通知权限已授权后自动隐藏；退出登录移至页底并保留确认提示。",
+          "downloadURL": "https://github.com/atsrxL/scatter-altstore/releases/download/v0.9.8/Scatter.ipa",
+          "size": 5209895,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.9.7",
           "buildVersion": "13",
           "date": "2026-12-12",
