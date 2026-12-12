@@ -19,6 +19,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "0.9.10",
+          "buildVersion": "15",
+          "date": "2026-12-12",
+          "localizedDescription": "全端默认保留期统一为收件箱 7 日、回收站再保留 7 日；修复核心图片剪贴板事件内存放大、缓存过期防卸载本机唯一副本、设置保存失败自动恢复同步、会话失效统一登出、双入口 401 续期与 5 秒常驻「元数据已更新」提示胶囊；修复 iOS 未登录阶段提示丢失、分享扩展缺扩展名补齐、分享重试去重退避、超限自动粘贴重复弹窗以及通知权限与「同系统同步」标注。",
+          "downloadURL": "https://github.com/atsrxL/scatter-altstore/releases/download/v0.9.10/Scatter.ipa",
+          "size": 5239400,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.9.8",
           "buildVersion": "14",
           "date": "2026-12-12",
