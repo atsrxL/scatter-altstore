@@ -19,6 +19,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "0.9.14",
+          "buildVersion": "16",
+          "date": "2026-12-15",
+          "localizedDescription": "资料库统一使用共享核心的查询和标签规则。手动标签与来源、设备分开显示，回收站内容在恢复前从其他视图隐藏。保留相册导入、分享扩展和原有滑动操作。",
+          "downloadURL": "https://github.com/atsrxL/scatter-altstore/releases/download/v0.9.14/Scatter.ipa",
+          "size": 5281310,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.9.10",
           "buildVersion": "15",
           "date": "2026-12-12",
