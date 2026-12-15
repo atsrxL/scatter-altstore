@@ -19,6 +19,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "0.9.15",
+          "buildVersion": "17",
+          "date": "2026-12-15",
+          "localizedDescription": "导入、下载或移除内容后，设置页会同步更新本机已用空间。资料库查询与其他客户端保持一致，并减少编辑标签时的重复刷新。",
+          "downloadURL": "https://github.com/atsrxL/scatter-altstore/releases/download/v0.9.15/Scatter.ipa",
+          "size": 5272421,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.9.14",
           "buildVersion": "16",
           "date": "2026-12-15",
